@@ -10,6 +10,29 @@ Tags: [[quantum]] [[photonics]]
 
 ---
 
+## 0. Foundation First
+
+Quantum key distribution is a way for two parties to learn a shared secret while making eavesdropping show up as disturbance or inconsistent correlations.
+
+The foundation is not "quantum encryption replaces all cryptography." It is narrower:
+- quantum states help distribute fresh key material
+- a public authenticated classical channel is still required
+- the final key is used by ordinary cryptographic protocols
+
+**Relatable example:** If a sealed envelope changes whenever someone opens it incorrectly, a sample of disturbed envelopes warns you not to trust the batch. BB84 makes that idea precise with incompatible measurement bases rather than paper seals.
+
+The BB84 mental model:
+1. Alice encodes a random bit in one of two bases.
+2. Bob guesses a basis when measuring.
+3. They keep only compatible basis choices.
+4. Too many errors imply noise or eavesdropping.
+
+**Common confusion:** QKD does not identify Eve on every photon. It bounds Eve's possible information statistically after sifting, error estimation, correction, and privacy amplification.
+
+**Foundation checkpoint:** Explain why announcing bases after measurement does not reveal the kept raw bit values.
+
+---
+
 ## 1. The Problem QKD Solves
 
 **Key distribution problem:** Alice and Bob want to communicate securely. They need a shared secret key. Classical key exchange (e.g., Diffie-Hellman, RSA) relies on computational hardness, which will be broken by quantum computers (Shor's algorithm).

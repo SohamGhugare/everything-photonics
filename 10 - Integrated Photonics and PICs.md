@@ -10,6 +10,27 @@ Tags: [[photonics]]
 
 ---
 
+## 0. Foundation First
+
+A photonic integrated circuit turns an optical table into a chip. Waveguides replace free-space paths, directional couplers replace beam splitters, and phase shifters replace moving mirrors or delay plates.
+
+The basic chip vocabulary is small:
+- a waveguide moves a mode
+- a coupler mixes two modes
+- a phase shifter changes interference
+- a resonator stores selected frequencies longer than others
+- an input/output coupler connects the chip to fiber or free space
+
+**Relatable example:** If free-space optics is a breadboard full of cables and knobs, a PIC is a routed circuit board for light. The same interference rules remain; the geometry becomes lithographically repeatable.
+
+Quantum photonics cares about PICs because phase drift and loss compound quickly when many modes are involved. Integration can improve stability and scale, but it does not magically remove coupling loss or fabrication error.
+
+**Common confusion:** A PIC is not automatically "quantum." It becomes quantum hardware when sources, transformations, measurements, and loss budgets support the desired optical quantum state.
+
+**Foundation checkpoint:** Explain how two couplers plus a phase shift become a tunable optical switch through interference.
+
+---
+
 ## 1. Waveguide Fundamentals
 
 An **integrated waveguide** confines light by total internal reflection in a high-index core surrounded by lower-index cladding — the same principle as optical fiber, but in a planar geometry.

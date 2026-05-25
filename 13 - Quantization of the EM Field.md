@@ -6,7 +6,31 @@ Tags: [[quantum]] [[photonics]]
 
 > **Why this matters:** This is the gateway to quantum optics. The quantum EM field introduces Fock states (definite photon number), vacuum fluctuations, and the creation/annihilation operator algebra. Everything in quantum photonics — single photons, entanglement, squeezing, quantum noise — follows directly from this quantization. This is the mathematical language of all quantum optical experiments.
 
-**Part of:** [[00 - Index]] | **Prev:** [[12 - Photonic Crystals]] | **Next:** [[14 - Coherent and Squeezed States]]
+**Part of:** [[00 - Index]] | **Prev:** [[12 - Photonic Crystals]] | **Next:** [[13a - Ladder Operators Fock States and Coherent States]]
+
+---
+
+## 0. Foundation First
+
+Classical optics treats a mode as an oscillating field amplitude. Quantum optics keeps the mode but asks a sharper question: what are the allowed quantum states of that field mode?
+
+The starting move is not "turn a wave into a tiny bead." It is:
+1. decompose the field into modes
+2. notice that each mode has harmonic-oscillator energy
+3. quantize that oscillator
+
+**Relatable example:** A guitar string has many standing-wave modes. Quantization says an optical mode is not excited by an arbitrary energy amount when photon number is the measurement question; its excitations come in steps of $\hbar\omega$.
+
+This introduces three foundational languages:
+- Fock states for definite photon number
+- quadratures for field-like amplitude and phase noise
+- mode operators for creating, removing, and transforming excitations
+
+The detailed ladder-operator intuition is expanded in [[13a - Ladder Operators Fock States and Coherent States]].
+
+**Common confusion:** Quantizing the field does not discard interference. It explains interference at the level of probability amplitudes for field modes and detection events.
+
+**Foundation checkpoint:** Explain why "one photon" must always be read as "one excitation in a specified mode."
 
 ---
 
@@ -182,4 +206,4 @@ where $::$ denotes normal ordering, $\eta$ = detector efficiency, $I$ = intensit
 
 ---
 
-**Prev:** [[12 - Photonic Crystals]] | **Next:** [[14 - Coherent and Squeezed States]]
+**Prev:** [[12 - Photonic Crystals]] | **Next:** [[13a - Ladder Operators Fock States and Coherent States]]

@@ -16,6 +16,20 @@ This guide takes you from Maxwell's equations all the way to photonic quantum ne
 
 ---
 
+## How To Read These Notes
+
+Each topic note now starts with **Foundation First** before the technical reference sections.
+
+For a first pass:
+1. Read the foundation section and its checkpoint.
+2. Follow the physical example until the topic feels visual.
+3. Keep only the minimum formulas needed to express that picture.
+4. Return to the detailed sections when you need derivations, metrics, or device specifics.
+
+This matters in photonics because the same object can be described as a ray, wave, mode, photon-count distribution, or quantum state depending on the question being asked.
+
+---
+
 ## Book Structure
 
 ### Part I — Classical Photonics Foundations
@@ -46,6 +60,7 @@ This guide takes you from Maxwell's equations all the way to photonic quantum ne
 | Note | Topic |
 |------|-------|
 | [[13 - Quantization of the EM Field]] | Fock states, creation/annihilation operators, vacuum fluctuations |
+| [[13a - Ladder Operators Fock States and Coherent States]] | Intuitive ladder-operator foundations, photon counting, Fock and coherent states |
 | [[14 - Coherent and Squeezed States]] | Glauber states, squeezing, Wigner function, phase space |
 | [[15 - Photon Statistics and Correlations]] | Mandel Q, HBT experiment, g⁽²⁾(τ), sub-Poissonian light |
 | [[16 - Entanglement and Bell States]] | EPR, Bell inequalities, CHSH, photonic entanglement generation |
@@ -79,7 +94,7 @@ This guide takes you from Maxwell's equations all the way to photonic quantum ne
 01 → 02 → 03 → 04 → 05 → 06 → 07 → 08 → 09 → 10
 
 **Quantum optics track (assumes classical optics):**
-13 → 14 → 15 → 16 → 17 → 18 → 26
+13 → 13a → 14 → 15 → 16 → 17 → 18 → 26
 
 **Quantum computing/information track:**
 16 → 17 → 18 → 20 → 21 → 22 → 23 → 29
@@ -88,7 +103,7 @@ This guide takes you from Maxwell's equations all the way to photonic quantum ne
 16 → 18 → 19 → 22 → 23 → 29
 
 **Sensing track:**
-13 → 14 → 15 → 24 → 25
+13 → 13a → 14 → 15 → 24 → 25
 
 ---
 
@@ -106,4 +121,4 @@ This guide takes you from Maxwell's equations all the way to photonic quantum ne
 
 ---
 
-*Generated 17th May '26 — cite primary sources within each note*
+*Foundation-first revision: 22nd May '26. Detailed sections remain as technical reference after the intuition pass.*

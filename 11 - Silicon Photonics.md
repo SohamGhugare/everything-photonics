@@ -10,6 +10,28 @@ Tags: [[photonics]]
 
 ---
 
+## 0. Foundation First
+
+Silicon photonics asks a practical question: can we route, interfere, modulate, and detect light using fabrication methods close to electronic chips?
+
+Silicon is attractive because:
+- its high index confines telecom light tightly
+- foundry processes can repeat many small components
+- waveguides, rings, modulators, detectors, and packaging can be co-designed
+
+It also has limits:
+- ordinary silicon does not provide a strong native $\chi^{(2)}$ process
+- tight confinement makes sidewall roughness and loss matter
+- modulation and photon generation often need platform-specific workarounds
+
+**Relatable example:** Silicon photonics is like building a dense city for light. Tight streets allow compact routing, but every rough corner and inefficient entrance costs traffic.
+
+**Common confusion:** "CMOS-compatible" does not mean every quantum-photonic function is already easy in silicon. It mainly means scalable manufacturing is plausible when the optical physics and packaging cooperate.
+
+**Foundation checkpoint:** Explain why silicon and silicon nitride can both be useful even though they trade confinement, loss, and nonlinear behavior differently.
+
+---
+
 ## 1. Silicon-on-Insulator (SOI) Platform
 
 **Layer structure:**

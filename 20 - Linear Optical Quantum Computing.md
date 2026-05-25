@@ -10,6 +10,25 @@ Tags: [[quantum]] [[photonics]]
 
 ---
 
+## 0. Foundation First
+
+Photons are excellent travelers and poor direct interactors. Linear optical quantum computing asks how to compute when beam splitters and phase shifters easily transform modes, but photons do not naturally apply strong gates to each other.
+
+The answer is a resource stack:
+- encode qubits into optical modes
+- use interference for deterministic single-qubit transformations
+- use measurements, ancilla photons, heralding, and feedforward to create effective entangling operations
+
+**Relatable example:** A beam splitter alone is like a train junction: it reroutes paths but does not make two passengers negotiate. Measurements and conditional routing provide the missing logic by making successful multi-photon interference events part of the computation.
+
+KLM matters because it showed "no strong optical nonlinearity" is not the same as "no scalable quantum computation." Modern photonic architectures often shift the same burden into cluster states, fusion, loss handling, and error correction.
+
+**Common confusion:** Linear optics alone is not universal if you mean only passive mode transformations with no measurement resources. The measurement and feedforward pieces are essential.
+
+**Foundation checkpoint:** Explain why one photon over two paths can encode a qubit, but an entangling two-qubit gate is a harder task.
+
+---
+
 ## 1. Why Linear Optics?
 
 **The challenge:** Quantum computing requires entangling gates (e.g., CNOT), which require photon-photon interactions. Photons in linear optics do not naturally interact.

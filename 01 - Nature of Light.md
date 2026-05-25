@@ -10,6 +10,28 @@ Tags: [[quantum]] [[photonics]]
 
 ---
 
+## 0. Foundation First
+
+Light is best learned through **questions we ask of it**. If we ask how a beam bends, focuses, diffracts, or interferes, the wave picture is powerful. If we ask how energy is exchanged with matter or what a detector records, the photon picture becomes unavoidable.
+
+The pictures are not enemies:
+- a classical electromagnetic wave describes field amplitude, phase, polarization, and energy flow
+- a photon is one quantum of excitation of the electromagnetic field
+- the experiment decides which description is the useful first language
+
+**Relatable example:** A dim double-slit experiment gives detector clicks one by one, but after many clicks an interference pattern appears. The clicks reveal discrete detection events; the pattern reveals probability amplitudes with wave-like phase.
+
+Keep three scales separate:
+1. Wavelength and frequency tell you the color or spectral band.
+2. Intensity tells you energy flow in a classical beam.
+3. Photon energy $E=h\nu$ tells you the energy transferred per quantum.
+
+**Common confusion:** "Wave-particle duality" does not mean light switches costume mid-flight. It means neither a tiny classical ball nor a purely classical ripple is the full quantum object.
+
+**Foundation checkpoint:** Before moving on, be able to explain why radio light and visible light are the same kind of field but have very different photon energies.
+
+---
+
 ## 1. Historical Development
 
 Light has been debated for centuries:

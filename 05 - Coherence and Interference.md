@@ -10,6 +10,27 @@ Tags: [[quantum]] [[photonics]]
 
 ---
 
+## 0. Foundation First
+
+Interference needs more than two beams overlapping. The beams must carry a phase relationship that remains meaningful during the measurement. **Coherence** tells you how reliable that phase relationship is.
+
+Use two complementary pictures:
+- temporal coherence asks how long a field remembers its phase
+- spatial coherence asks how well separated points across a wavefront share phase
+
+**Relatable example:** Two musicians can play the same note but drift in timing. For a short moment they sound aligned; later the beat pattern washes out. Two optical paths behave similarly when the source phase changes before the delayed copy returns.
+
+In a lab this becomes concrete:
+- path difference smaller than coherence length gives visible fringes
+- a single spatial mode makes interference cleaner
+- indistinguishable photons extend the coherence question into quantum interference
+
+**Common confusion:** Coherence is not simply "brightness" or "laser-ness." A bright source can be incoherent, and a weak source can still carry a stable phase relation over the relevant delay.
+
+**Foundation checkpoint:** Given a broad-spectrum LED and a narrow laser, predict which survives a larger interferometer path mismatch and explain why.
+
+---
+
 ## 1. Classical Coherence Theory
 
 ### 1.1 Mutual Coherence Function

@@ -10,6 +10,25 @@ Tags: [[photonics]]
 
 ---
 
+## 0. Foundation First
+
+A photonic crystal uses **periodic structure** to decide which optical waves are allowed to propagate. The core analogy is with a crystal for electrons: repeated structure creates bands, and gaps appear where propagation cannot satisfy the wave constraints.
+
+Think of it as interference engineered into the material:
+- repeated layers can reflect a wavelength strongly
+- a lattice can forbid a range of guided optical modes
+- a deliberate defect can trap light inside a forbidden region
+
+**Relatable example:** A line of evenly spaced pushes can reinforce a swing only for certain rhythms. Periodic dielectric structure reinforces or rejects optical propagation depending on phase accumulated per period.
+
+The real payoff is control of **where light can go** and **how long it stays**. Cavities, slow-light waveguides, and photonic-crystal fibers are all different uses of that control.
+
+**Common confusion:** A photonic bandgap is not just ordinary mirror reflection with a fancy name. It comes from allowed and forbidden wave solutions of the periodic structure.
+
+**Foundation checkpoint:** Explain why removing one hole or layer from a periodic structure can create a localized optical mode.
+
+---
+
 ## 1. Photonic Bandgap — Analogy with Electronic Bandgaps
 
 **Electronic crystal:** Periodic atomic potential $V(\mathbf{r})$ → Bloch waves → electronic band structure → electronic bandgap.

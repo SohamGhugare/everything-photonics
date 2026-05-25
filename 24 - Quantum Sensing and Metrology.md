@@ -10,6 +10,25 @@ Tags: [[quantum]] [[photonics]]
 
 ---
 
+## 0. Foundation First
+
+Sensing turns a physical quantity into a change in an optical state and then estimates that change from measurements. Quantum metrology asks whether state preparation and measurement can make that estimate more precise for the same resources.
+
+The first example is phase:
+- independent photon statistics usually give uncertainty scaling like $1/\sqrt{N}$
+- selected quantum resources can improve the scaling or the constant factor
+- loss and technical noise decide what survives in practice
+
+**Relatable example:** Averaging many independent noisy measurements reduces random error slowly. Correlated resources can make the measurements share information more efficiently, but a fragile correlation can be ruined by loss.
+
+NOON states teach the idealized entanglement picture. Squeezed light teaches the practical interferometer picture: reduce noise in the quadrature that your readout actually uses.
+
+**Common confusion:** "Heisenberg limit" is not a guarantee that every entangled optical sensor wins in a real lossy experiment.
+
+**Foundation checkpoint:** Explain why reshaping quantum noise can help a phase measurement even when total uncertainty constraints remain.
+
+---
+
 ## 1. Classical Limits to Measurement
 
 **Standard Quantum Limit (SQL) / Shot Noise Limit (SNL):**

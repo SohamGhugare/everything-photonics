@@ -10,6 +10,29 @@ Tags: [[quantum]] [[photonics]]
 
 ---
 
+## 0. Foundation First
+
+A useful single-photon source does more than make a detector click occasionally. It should put **one photon in the desired optical mode at the desired time**, with little chance of extra photons and with high compatibility with other photons.
+
+Separate the metrics:
+- purity asks whether multiphoton events are suppressed
+- brightness and extraction ask how often a usable photon arrives
+- indistinguishability asks whether photons can interfere with each other
+
+**Relatable example:** For an orchestra, "a note happened" is not enough. You also care whether it arrived on cue, whether two instruments accidentally played, and whether repeated notes match pitch and timing. Single-photon engineering has the same separation of concerns.
+
+There are two major source intuitions:
+- an emitter such as a quantum dot can be triggered to relax once
+- a pair source such as SPDC can herald one photon by detecting its partner
+
+Detectors close the loop: a source claim is meaningful only relative to what photon-counting and interference measurements verify.
+
+**Common confusion:** Heralded does not mean deterministic. A herald tells you a probabilistic source succeeded on that trial.
+
+**Foundation checkpoint:** Explain why $g^{(2)}(0)$ and HOM visibility measure different failures of a photon source.
+
+---
+
 ## 1. Figures of Merit for Single-Photon Sources
 
 An ideal single-photon source produces exactly one photon per trigger pulse, in a well-defined mode, with high efficiency. The key metrics:

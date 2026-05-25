@@ -10,6 +10,25 @@ Tags: [[quantum]] [[photonics]]
 
 ---
 
+## 0. Foundation First
+
+Boson sampling is a deliberately narrow photonic task: inject photons into a linear interferometer and sample the output count patterns.
+
+It is useful as a foundation because it isolates one hard ingredient:
+- many optical paths interfere
+- photons are indistinguishable bosons
+- output probabilities combine many amplitudes at once
+
+**Relatable example:** With one photon, you can track amplitudes through a maze of beam splitters. With many indistinguishable photons, many multi-photon histories lead to the same output pattern and must be added before squaring. That combinatorial growth is the point.
+
+Boson sampling is not a general-purpose quantum computer. It is a benchmark family showing why high-quality sources, interferometers, low loss, and photon-number measurements become computationally interesting together.
+
+**Common confusion:** "Sampling" does not mean we compute every output probability first. The device physically produces samples from a distribution whose exact classical calculation becomes hard.
+
+**Foundation checkpoint:** Explain why distinguishable labeled photons would remove the central many-boson interference advantage.
+
+---
+
 ## 1. The Boson Sampling Problem
 
 **Setup:** $n$ single photons injected into the first $n$ input ports of an $m$-mode linear interferometer ($m \gg n$) described by a unitary matrix $U \in U(m)$. Measure photon number at output ports.

@@ -10,6 +10,27 @@ Tags: [[quantum]] [[photonics]]
 
 ---
 
+## 0. Foundation First
+
+An electromagnetic wave carries an oscillating electric field and magnetic field while it propagates. For most optical intuition, track the **electric field**: its direction gives polarization, its phase tells you how it combines with other waves, and its frequency tells you the color.
+
+For a beam traveling along $z$, the electric field can point in the transverse $x$-$y$ plane:
+- a fixed direction gives linear polarization
+- equal transverse components with a quarter-cycle phase offset give circular polarization
+- most other combinations give elliptical polarization
+
+**Relatable example:** Shake a rope only up and down and its displacement has one direction. Shake it with two sideways motions out of step and the tip traces a circle or ellipse. Polarization is the optical version of that transverse motion.
+
+Polarization matters early in photonics because it is both:
+- a classical property changed by wave plates, birefringence, and fibers
+- a convenient photonic qubit basis such as $|H\rangle$ and $|V\rangle$
+
+**Common confusion:** A Jones vector is not a photon state by itself. The same two-component math can describe a classical polarization amplitude or a single-photon polarization state depending on the physical context.
+
+**Foundation checkpoint:** If a quarter-wave plate adds a relative phase between two field components, explain why it can convert linear polarization into circular polarization.
+
+---
+
 ## 1. Plane Wave Solutions
 
 The simplest solution to the wave equation is a **monochromatic plane wave:**

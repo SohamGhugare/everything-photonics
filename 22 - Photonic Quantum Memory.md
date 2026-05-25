@@ -10,6 +10,28 @@ Tags: [[quantum]] [[photonics]]
 
 ---
 
+## 0. Foundation First
+
+A photonic quantum memory is a device that maps a flying optical state into a longer-lived material degree of freedom and later maps it back without losing the relevant quantum information.
+
+Why store light at all? Because networks are probabilistic. One link may succeed now while another link succeeds later. Memory lets the first success wait.
+
+**Relatable example:** Without memory, two rare deliveries must arrive at the same door at the same instant. With storage, the first delivery can be kept while the second is retried. Quantum memory is the fragile, state-preserving version of that buffer.
+
+Every memory tradeoff can be read through a few questions:
+- did the photon come back?
+- did its state survive?
+- how long can it wait?
+- how many temporal, spectral, or spatial modes can wait together?
+
+EIT, AFC, and spin-wave memories are different physical answers to those questions.
+
+**Common confusion:** A quantum memory is not a classical detector followed by a re-emitter. Measurement would generally destroy the unknown optical quantum state being stored.
+
+**Foundation checkpoint:** Explain why a memory improves long-distance entanglement attempts even if each individual elementary link is still lossy.
+
+---
+
 ## 1. Why Quantum Memory?
 
 **The problem:** Alice and Bob want to share entanglement over a long fiber link. SPDC sources generate photon pairs — but the probability a pair survives transmission over $L$ km of fiber is $\eta = 10^{-\alpha L/10}$ (attenuation $\alpha \sim 0.2$ dB/km).

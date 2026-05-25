@@ -10,6 +10,25 @@ Tags: [[photonics]]
 
 ---
 
+## 0. Foundation First
+
+Geometric optics is the **large-feature shortcut** for light. When objects, lenses, and apertures are much larger than the wavelength, it is often enough to draw rays that show where energy travels and how an image forms.
+
+The main intuition is simple:
+- light accumulates optical path length $nL$
+- refraction happens because the best path changes when speed changes between media
+- lenses reshape ray directions so many rays meet at an image or focus
+
+**Relatable example:** A lifeguard running on sand and swimming in water may choose a bent path because the travel speeds differ. Fermat's principle gives the optical version of that "best travel time" idea and leads to Snell's law.
+
+Ray optics is powerful but incomplete. It predicts the focus location of a lens; diffraction later tells you why the focus cannot shrink to a mathematical point.
+
+**Common confusion:** A ray is not a thin physical thread inside the beam. It is a bookkeeping line for direction and imaging when wave effects are not the first concern.
+
+**Foundation checkpoint:** Before using an ABCD matrix, explain in words what free propagation and a thin lens do to a ray's height and angle.
+
+---
+
 ## 1. Fermat's Principle
 
 **Fermat's Principle:** Light travels between two points along the path for which the **optical path length (OPL)** is stationary (minimum, maximum, or saddle):

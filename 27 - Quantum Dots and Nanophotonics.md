@@ -10,6 +10,27 @@ Tags: [[quantum]] [[photonics]]
 
 ---
 
+## 0. Foundation First
+
+A quantum dot is a small semiconductor region that confines charge carriers tightly enough to produce atom-like optical transitions inside a solid-state device.
+
+That creates a useful pairing:
+- the dot provides discrete emission events
+- nanophotonic structure decides where the emitted light goes and how efficiently it is collected
+
+**Relatable example:** A tiny bell may ring with a clear note, but a room or horn determines whether the sound reaches your microphone. Quantum dots provide the emitter; cavities, gratings, pillars, and waveguides provide the optical environment.
+
+The learning order matters:
+1. excitons and biexcitons give the optical transitions
+2. dephasing and spectral wandering spoil photon matching
+3. Purcell enhancement and mode engineering improve speed, direction, and usefulness
+
+**Common confusion:** "Artificial atom" is an analogy, not an identity. A dot lives in a material environment with phonons, charge noise, fabrication variation, and coupling constraints.
+
+**Foundation checkpoint:** Explain why a dot that emits one photon per trigger can still fail an indistinguishability test.
+
+---
+
 ## 1. Quantum Dot Physics
 
 ### 1.1 Confinement and Discrete Energy Levels

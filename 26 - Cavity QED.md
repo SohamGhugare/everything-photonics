@@ -10,6 +10,29 @@ Tags: [[quantum]] [[photonics]]
 
 ---
 
+## 0. Foundation First
+
+Cavity QED studies what changes when an emitter and an optical mode meet repeatedly instead of interacting once in open space.
+
+A cavity does two related things:
+- it selects and stores a field mode
+- it changes how strongly an emitter couples to that mode relative to loss channels
+
+**Relatable example:** A singer in open air sends sound everywhere. In a resonant room, a selected note returns and interacts with the singer's next sound strongly. A quantum emitter in a cavity gets the optical version, with single excitations exchanged between emitter and mode.
+
+The three rates to watch are:
+- $g$ for coherent emitter-cavity coupling
+- $\kappa$ for cavity leakage
+- $\gamma$ for emitter decay outside the desired coherent exchange
+
+If loss wins, the cavity can still redirect and speed emission through the Purcell effect. If coherent coupling wins, one excitation can oscillate between matter and light before it decays.
+
+**Common confusion:** A high-$Q$ cavity alone does not guarantee strong coupling. Mode volume, spectral alignment, dipole alignment, and loss rates all matter.
+
+**Foundation checkpoint:** Explain the physical difference between enhancing emission into a cavity mode and coherently swapping one excitation back and forth.
+
+---
+
 ## 1. The Jaynes-Cummings Model
 
 The **Jaynes-Cummings (JC) model** describes a two-level atom (TLA) coupled to a single cavity mode. It is exactly solvable under the **rotating wave approximation (RWA)**.

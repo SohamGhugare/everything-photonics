@@ -10,6 +10,26 @@ Tags: [[quantum]] [[photonics]]
 
 ---
 
+## 0. Foundation First
+
+A photonic quantum network connects stationary quantum systems with flying photonic states. The key resource is not only "sending qubits"; it is creating, storing, swapping, and using entanglement across distance.
+
+Build a network picture from roles:
+- photons carry quantum states between places
+- matter systems can store and process local quantum information
+- classical messages herald success and coordinate feedforward
+- repeaters and memories fight loss and waiting time
+
+**Relatable example:** A distributed computer needs links, buffers, processors, and protocols. A quantum network needs analogous roles, but copying and measuring unknown quantum states are restricted, so entanglement becomes the central currency.
+
+Applications then sit on top of that stack: key distribution, remote computation, distributed sensing, clock links, and eventually networked quantum processors.
+
+**Common confusion:** A quantum internet is not a faster classical internet. Its distinctive capabilities come from quantum states and entanglement that classical packets cannot represent.
+
+**Foundation checkpoint:** Explain why a network node usually needs both an optical interface and a local matter system.
+
+---
+
 ## 1. The Quantum Network Stack
 
 ### 1.1 Classical vs. Quantum Networks

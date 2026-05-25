@@ -10,6 +10,26 @@ Tags: [[quantum]] [[photonics]]
 
 ---
 
+## 0. Foundation First
+
+A classical fiber link can fight loss by amplifying signals. A quantum link cannot simply copy an unknown state at intermediate points. Quantum repeaters solve the distance problem by distributing entanglement in shorter segments and extending it with quantum operations.
+
+The basic pattern is:
+1. create entanglement on neighboring links
+2. store successful links when needed
+3. perform entanglement swapping at intermediate nodes
+4. use purification or error correction when quality is insufficient
+
+**Relatable example:** Instead of trying to throw a fragile object across a continent in one attempt, build reliable handoff stations. Quantum handoffs do not pass a copied object; they stitch entanglement across links using measurements and classical announcements.
+
+The "generation" labels in repeater architectures mainly tell you how much they rely on heralding, memory waiting, purification, and fault-tolerant correction.
+
+**Common confusion:** A repeater is not just an optical amplifier with a quantum name. The no-cloning constraint changes the entire mechanism.
+
+**Foundation checkpoint:** Explain entanglement swapping in words using links A-M and M-B.
+
+---
+
 ## 1. The Repeater Problem
 
 ### 1.1 The No-Cloning Limit

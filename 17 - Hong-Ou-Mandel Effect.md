@@ -10,6 +10,26 @@ Tags: [[quantum]] [[photonics]]
 
 ---
 
+## 0. Foundation First
+
+The Hong-Ou-Mandel effect is the first two-photon experiment to internalize. It asks what happens when two photons reach opposite inputs of a balanced beam splitter and there is no physical label by which they can be told apart.
+
+There are two coincidence histories:
+- both photons transmit
+- both photons reflect
+
+For indistinguishable photons these are probability amplitudes for the same outcome, so they interfere. At a balanced beam splitter the coincidence amplitudes cancel and both photons leave together.
+
+**Relatable example:** If two routes lead to an outcome and no measurement can tell which route occurred, quantum mechanics adds amplitudes before probabilities. HOM is that rule made visible in a coincidence counter.
+
+The dip is useful because distinguishability leaks in through timing, spectrum, polarization, spatial mode, or dephasing. The experiment turns "are these photons really identical for interference?" into a measurable visibility.
+
+**Common confusion:** HOM bunching is not ordinary particles choosing the same exit because they attract. It is destructive interference of the one-photon-per-output amplitudes.
+
+**Foundation checkpoint:** Explain why delaying one photon removes the HOM dip.
+
+---
+
 ## 1. The Experiment
 
 **Hong, Ou & Mandel (1987):** Two photons produced by SPDC arrive simultaneously at a 50:50 beam splitter, one photon per input port.

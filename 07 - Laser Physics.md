@@ -10,6 +10,29 @@ Tags: [[photonics]]
 
 ---
 
+## 0. Foundation First
+
+A laser is not just "bright light." It is a feedback system that makes one optical field mode win over loss and noise.
+
+Build the picture in order:
+1. a pump stores energy in a gain medium
+2. population inversion makes stimulated emission beat absorption
+3. a cavity feeds selected light back through the gain medium
+4. output coupling leaks out a controlled beam
+
+**Relatable example:** A microphone and speaker can howl only when loop gain beats loss at a favored frequency. A laser cavity is the optical version with gain supplied by stimulated emission and modes selected by the resonator.
+
+The core laser questions are therefore:
+- does gain exceed loss at threshold?
+- which longitudinal and transverse modes fit the cavity?
+- how stable are frequency, phase, and beam shape?
+
+**Common confusion:** Coherence is not produced simply because photons are numerous. The cavity, gain dynamics, and mode selection are what make a laser field organized.
+
+**Foundation checkpoint:** Draw a cavity with a gain medium and explain what happens below threshold, at threshold, and above threshold.
+
+---
+
 ## 1. Laser Principles
 
 **LASER** = Light Amplification by Stimulated Emission of Radiation.

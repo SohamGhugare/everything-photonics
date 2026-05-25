@@ -10,6 +10,26 @@ Tags: [[photonics]]
 
 ---
 
+## 0. Foundation First
+
+Fibers and waveguides are **roads for optical modes**. They do not merely "trap rays"; they shape which transverse field patterns can propagate and how those patterns change with distance.
+
+Start with four practical questions:
+- what keeps light confined?
+- how many modes can the guide carry?
+- how much power is lost per distance?
+- do different colors or polarizations arrive at different times?
+
+**Relatable example:** A hallway constrains how sound patterns fit across it. A narrow enough optical guide supports only one clean transverse pattern, which is why single-mode fiber is so useful for interference and quantum transmission.
+
+For quantum photonics, loss is harsher than in ordinary communications. A classical link can amplify a weak signal; an unknown quantum state cannot simply be copied and boosted.
+
+**Common confusion:** "Single-mode" does not mean "one photon." It means one allowed spatial propagation mode over the wavelength range of interest.
+
+**Foundation checkpoint:** Explain why single-mode fiber helps two photons interfere more cleanly than a guide carrying many uncontrolled spatial modes.
+
+---
+
 ## 1. Total Internal Reflection and Guidance
 
 A **step-index optical fiber** consists of:

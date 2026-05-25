@@ -6,7 +6,25 @@ Tags: [[quantum]] [[photonics]]
 
 > **Why this matters:** Coherent states are the quantum description of laser light — and the classical limit of quantum optics. Squeezed states reduce noise below the vacuum level in one quadrature, enabling measurements with precision beyond the standard quantum limit. Squeezed light is a central resource in continuous-variable (CV) quantum information, gravitational wave detection (LIGO), and CV-QKD.
 
-**Part of:** [[00 - Index]] | **Prev:** [[13 - Quantization of the EM Field]] | **Next:** [[15 - Photon Statistics and Correlations]]
+**Part of:** [[00 - Index]] | **Prev:** [[13a - Ladder Operators Fock States and Coherent States]] | **Next:** [[15 - Photon Statistics and Correlations]]
+
+---
+
+## 0. Foundation First
+
+Once field modes are quantized, not every useful state has a definite photon count. Two especially important families are:
+- **coherent states**, which behave most like a classical laser field
+- **squeezed states**, which redistribute unavoidable quantum uncertainty
+
+Picture the two quadratures as two perpendicular axes describing a field mode. Vacuum has uncertainty on both axes. A coherent state shifts that uncertainty cloud away from the origin without changing its basic size. A squeezed state presses the cloud narrower on one axis and stretches it on the other.
+
+**Relatable example:** If your measurement cares mostly about one noisy direction, squeezing is like trading slack from the less important direction into precision on the important one. Quantum mechanics does not remove the total constraint; it lets you reshape it.
+
+Coherent states matter because a laser-like field has a mean complex amplitude and noisy photon counts. Squeezed states matter because measurements often care about one quadrature more than its conjugate.
+
+**Common confusion:** "Minimum uncertainty" does not mean "no uncertainty." Coherent states still have shot noise; squeezed states reduce one noise component only by increasing the conjugate one.
+
+**Foundation checkpoint:** Explain how a state can look classical in its mean field yet still produce random photon counts.
 
 ---
 
@@ -203,4 +221,4 @@ Squeezed states can approach but not reach the Heisenberg limit (NOON states do 
 
 ---
 
-**Prev:** [[13 - Quantization of the EM Field]] | **Next:** [[15 - Photon Statistics and Correlations]]
+**Prev:** [[13a - Ladder Operators Fock States and Coherent States]] | **Next:** [[15 - Photon Statistics and Correlations]]

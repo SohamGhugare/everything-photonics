@@ -10,6 +10,25 @@ Tags: [[quantum]] [[photonics]]
 
 ---
 
+## 0. Foundation First
+
+Topological photonics asks whether a **global property of a band structure** can make some optical modes robust against local imperfections.
+
+The first mental model is boundary behavior:
+- a bulk structure has bands and gaps
+- two regions can have different topological character
+- their boundary can carry modes that cannot disappear unless the gap or protecting condition changes
+
+**Relatable example:** A road painted on a map can be rerouted by one pothole. A coastline exists because two large regions meet; a small bump changes its shape but not the fact that the boundary is there. Topological edge-mode intuition is closer to the second picture.
+
+Do not start with every invariant at once. Learn the SSH chain first: alternating couplings can place a localized mode at an edge. Then use that as a bridge to higher-dimensional edge and corner states.
+
+**Common confusion:** Topological protection is not immunity to every loss, disorder, coupling error, or fabrication defect. It protects specific mode properties under specific assumptions.
+
+**Foundation checkpoint:** Explain why an edge mode is about the relation between bulk regions, not just a conveniently placed defect cavity.
+
+---
+
 ## 1. Topological Concepts in Photonics
 
 ### 1.1 Why Topology?

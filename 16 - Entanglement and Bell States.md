@@ -10,6 +10,25 @@ Tags: [[quantum]] [[photonics]]
 
 ---
 
+## 0. Foundation First
+
+Entanglement is not ordinary correlation with quantum vocabulary. It appears when the joint state is well defined but the parts cannot each be assigned their own independent pure state.
+
+**Relatable example:** A classical pair of envelopes can hide "red" in one and "blue" in the other before you open them. An entangled photonic pair can instead be prepared so that polarization outcomes are not prewritten for all measurement bases, yet their correlations follow a precise joint state.
+
+Bell states are the clean two-qubit examples. They teach three ideas at once:
+- the pair must be described jointly
+- local measurements give random outcomes
+- correlations depend on chosen measurement bases
+
+Photons make entanglement practical because polarization, path, time bins, and frequency bins can all carry useful degrees of freedom.
+
+**Common confusion:** Entanglement does not send controllable information faster than light. The useful correlations are revealed only when measurement records are compared or used with a classical channel.
+
+**Foundation checkpoint:** Explain the difference between $(|H\rangle+|V\rangle)_A(|H\rangle+|V\rangle)_B/2$ and $(|HH\rangle+|VV\rangle)/\sqrt{2}$.
+
+---
+
 ## 1. Entanglement — Definition
 
 A bipartite state $|\psi_{AB}\rangle \in \mathcal{H}_A \otimes \mathcal{H}_B$ is **entangled** if it cannot be written as a product state:

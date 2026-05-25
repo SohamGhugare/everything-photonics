@@ -10,6 +10,30 @@ Tags: [[quantum]] [[photonics]]
 
 ---
 
+## 0. Foundation First
+
+Photon statistics ask a different question from average brightness. Two sources can deliver the same mean count rate while their photons arrive with very different patterns.
+
+Keep three patterns in mind:
+- a Fock state has a sharp photon number
+- a coherent field gives Poisson-like counting noise
+- thermal light tends to bunch into brighter and dimmer fluctuations
+
+**Relatable example:** Three checkout counters can average ten customers per minute. One could release exactly ten on schedule, one could release independent random arrivals, and one could release bursts. Mean rate alone misses the pattern.
+
+The correlation $g^{(2)}(0)$ asks whether two detections like to occur together:
+- below 1 means antibunching
+- at 1 means no excess two-click correlation
+- above 1 means bunching
+
+That is why an HBT setup is so useful: it converts "what kind of light is this?" into a coincidence-counting experiment.
+
+**Common confusion:** A low mean photon number is not proof of a single-photon source. A weak coherent pulse still sometimes contains zero photons and sometimes more than one.
+
+**Foundation checkpoint:** Explain why $g^{(2)}(0)=0$ is natural for an ideal single photon but impossible for a classical intensity fluctuation model.
+
+---
+
 ## 1. Photon Number Distributions
 
 Different quantum states of light have characteristically different photon number distributions $P(n) = \langle n|\hat{\rho}|n\rangle$:

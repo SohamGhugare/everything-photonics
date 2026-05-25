@@ -10,6 +10,25 @@ Tags: [[photonics]]
 
 ---
 
+## 0. Foundation First
+
+Wave optics begins where rays stop being enough. A wave has phase across an aperture, so different parts of the same beam can reinforce or cancel at a later point.
+
+That one idea explains a lot:
+- a narrow slit spreads light because many parts of its wavefront interfere at different angles
+- a grating sends wavelengths to different angles because a periodic structure repeats the same phase condition
+- a lens can be viewed as a device that arranges phase so light adds strongly at a focus
+
+**Relatable example:** A doorway that is narrow compared with a water wave lets the wave fan out after the opening. A very wide doorway mostly preserves direction. Optical diffraction follows the same aperture-size-versus-wavelength intuition.
+
+Fourier optics formalizes the idea that shape in one plane becomes spatial-frequency content in another. On a first pass, read that as: **fine features need large angular spread**.
+
+**Common confusion:** Diffraction is not a defect that appears only in bad optics. It is the normal propagation of finite wavefronts and sets the baseline resolution limit.
+
+**Foundation checkpoint:** Explain why making an aperture smaller usually makes the far-field pattern wider.
+
+---
+
 ## 1. Huygens-Fresnel Principle
 
 **Huygens' principle:** Every point on a wavefront acts as a source of secondary spherical wavelets. The new wavefront is the envelope of these wavelets.

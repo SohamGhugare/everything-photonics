@@ -10,6 +10,25 @@ Tags: [[quantum]] [[photonics]]
 
 ---
 
+## 0. Foundation First
+
+Light and matter exchange energy only when the field and the material transition fit each other. A two-level atom is the cleanest first model: it has a lower state, a higher state, and an energy gap that selects a resonant photon frequency.
+
+There are three distinct events:
+- **absorption:** light lifts the atom upward
+- **spontaneous emission:** an excited atom decays without an incoming trigger photon
+- **stimulated emission:** an incoming field encourages an excited atom to emit into the same optical mode
+
+**Relatable example:** Absorption is like paying exactly the elevator fare to go up one floor. Spontaneous emission is the passenger eventually coming down on their own. Stimulated emission is a passing crowd making the exit happen into the same flow, which is why amplification can become coherent.
+
+This note is the bridge from "light as a field" to "light made and amplified by materials." Lasers need stimulated emission, and single-photon sources often start from controlled spontaneous emission.
+
+**Common confusion:** Spontaneous does not mean "uncaused." It means there is no classical drive photon selecting the emission event; the quantum electromagnetic environment still matters.
+
+**Foundation checkpoint:** Explain why a two-level system driven only by light cannot maintain a useful population inversion.
+
+---
+
 ## 1. Two-Level Atom Model
 
 A simple atom with two energy levels: ground state $|g\rangle$ (energy $E_1$) and excited state $|e\rangle$ (energy $E_2$).

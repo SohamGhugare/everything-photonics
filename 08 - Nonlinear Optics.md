@@ -10,6 +10,28 @@ Tags: [[quantum]] [[photonics]]
 
 ---
 
+## 0. Foundation First
+
+Linear optics assumes the material response scales proportionally with field strength. Nonlinear optics begins when a strong field drives the material hard enough that its polarization mixes field amplitudes together.
+
+The intuition is **frequency mixing**:
+- two equal frequencies can combine into a second harmonic
+- one pump photon can split into a signal-idler pair in down-conversion
+- two pump photons can seed a signal-idler pair in four-wave mixing
+
+**Relatable example:** A perfectly linear spring returns only the frequency you drive into it. A nonlinear spring generates harmonics and mixed tones. A nonlinear optical medium does the same kind of mixing with electromagnetic fields.
+
+For quantum photonics, the important leap is that "mixing" can create quantum resources:
+- SPDC produces correlated photon pairs
+- parametric amplification produces squeezing
+- integrated four-wave mixing produces pairs where $\chi^{(2)}$ is unavailable
+
+**Common confusion:** Energy conservation alone is not enough. Phase matching decides whether microscopic contributions add coherently along the device or cancel out.
+
+**Foundation checkpoint:** Explain why down-converted signal and idler photons are born correlated even before writing their joint state.
+
+---
+
 ## 1. Nonlinear Polarization
 
 In linear optics: $\mathbf{P} = \varepsilon_0 \chi^{(1)} \mathbf{E}$

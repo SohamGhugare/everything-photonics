@@ -10,6 +10,26 @@ Tags: [[quantum]] [[photonics]]
 
 ---
 
+## 0. Foundation First
+
+Discrete-variable photonics often asks "which photon-number or qubit outcome occurred?" Continuous-variable photonics asks about field quadratures whose measurement outcomes vary continuously.
+
+The intuition comes from the harmonic oscillator:
+- one mode has two conjugate quadratures, like position and momentum
+- coherent states are displaced vacuum-noise clouds
+- squeezing reshapes those clouds
+- homodyne detection reads a chosen quadrature using a phase reference
+
+**Relatable example:** Photon counting is like counting coins in a jar. Homodyne measurement is closer to reading the position of a noisy pointer whose orientation depends on the phase reference you choose.
+
+CV methods are powerful because Gaussian states, squeezers, beam splitters, and homodyne detectors fit optical hardware naturally. Universal computation still needs a non-Gaussian ingredient.
+
+**Common confusion:** Continuous variables do not mean "classical variables." Quadratures are quantum observables with noncommuting noise constraints.
+
+**Foundation checkpoint:** Explain why changing the local-oscillator phase changes which quadrature a homodyne detector measures.
+
+---
+
 ## 1. CV vs. Qubit (DV) Comparison
 
 | Feature | Discrete Variable (DV) | Continuous Variable (CV) |
